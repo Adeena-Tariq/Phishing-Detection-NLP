@@ -1,6 +1,4 @@
-# ContextGuard
-
-**Bilingual Phishing and Scam Message Detection**
+# 🛡️ Phishing Scam Detection
 
 ContextGuard is an NLP-based application that detects potentially suspicious messages written in **English and Roman Urdu**. It classifies messages as either *Legitimate* or *Suspicious* using machine learning and deep learning techniques.
 
@@ -140,8 +138,8 @@ ContextGuard/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd ContextGuard
+git clone https://github.com/Adeena-Tariq/Phishing_Scam_Detection.git
+cd Phishing_Scam_Detection
 ```
 
 ### 2. Create a Virtual Environment
@@ -176,11 +174,7 @@ pip install -r requirements.txt
 streamlit run app/<entry-file>.py
 ```
 
-Replace `<entry-file>` with the actual Streamlit application filename.
-
 ## Application Preview
-
-Screenshots of the ContextGuard dashboard and prediction interface can be added here.
 
 ```text
 screenshots/
