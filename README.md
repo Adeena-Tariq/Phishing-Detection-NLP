@@ -171,15 +171,7 @@ pip install -r requirements.txt
 ### 4. Run the Application
 
 ```bash
-streamlit run app/<entry-file>.py
-```
-
-## Application Preview
-
-```text
-screenshots/
-├── dashboard.png
-└── prediction.png
+streamlit run app.py
 ```
 
 ## Limitations
